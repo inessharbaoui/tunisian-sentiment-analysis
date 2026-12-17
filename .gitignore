@@ -8,3 +8,4 @@ models/
 *.pt
 *.bin
 *.safetensors
+results/error_sample_*.csv
