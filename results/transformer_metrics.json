@@ -1,8 +1,8 @@
 {
   "model": "xlm-roberta-base",
-  "val_macro_f1": 0.9143975931822439,
-  "tsac_test_macro_f1": 0.9199257308850326,
-  "tsac_test_no_near_dup_macro_f1": 0.915681732020745,
+  "val_macro_f1": 0.9384032219853116,
+  "tsac_test_macro_f1": 0.9341189187195367,
+  "tsac_test_no_near_dup_macro_f1": 0.9290782811579644,
   "tsac_test_no_near_dup_n": 2895,
-  "tunizi_macro_f1": 0.7047032894891092
+  "tunizi_macro_f1": 0.718529593353468
 }
