@@ -45,7 +45,7 @@ Binary sentiment classification (positive / negative) of Tunisian dialect commen
 ![Positive example](docs/demo_positive.png)
 ![Negative example](docs/demo_negative.png)
 
-Known failure: the word "mhleh" (positive) is predicted negative by the demo model with a low score, and only weakly positive by the baseline.
+The demo also loads the TF-IDF baseline as a second opinion. It shows "Uncertain" when the XLM-R confidence is below 0.70 or when the two models disagree. The 0.70 threshold was fixed in advance and not tuned. Measured with the 3-epoch model (src/find_uncertain.py, single run): on TSAC test, 10.9% of comments are flagged, with accuracy 0.980 on the others and 0.431 on the flagged ones (0.920 overall). On TUNIZI, 30.1% are flagged, with accuracy 0.801 on the others and 0.485 on the flagged ones (0.706 overall). Known weak case: the word "mhleh", which the author considers positive, is not classified firmly and appears as uncertain, leaning negative.
 
 ![Failure case](docs/demo_failure.png)
 
@@ -67,3 +67,6 @@ For XLM-R, run src/train_transformer.py on a GPU with the four CSV files from da
 - Only positive and negative classes. No neutral class and no French.
 - 49 TUNIZI texts also appear in TSAC (26 in train, 23 in test).
 - The TUNIZI license is unclear.
+
+
+
