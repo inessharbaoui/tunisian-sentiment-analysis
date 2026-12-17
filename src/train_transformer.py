@@ -1,4 +1,4 @@
-"""Fine-tune XLM-R on the fixed TSAC splits. Run on a GPU (Colab or Kaggle)."""
+﻿"""Fine-tune XLM-R on the fixed TSAC splits. Run on a GPU (Colab or Kaggle)."""
 import json
 import re
 
@@ -11,7 +11,7 @@ from transformers import (AutoModelForSequenceClassification, AutoTokenizer,
                           set_seed)
 
 MODEL = "xlm-roberta-base"
-SEED, EPOCHS, BATCH = 42, 3, 32
+SEED, EPOCHS, BATCH = 42, 6, 32
 set_seed(SEED)
 
 data = {n: pd.read_csv(f"{n}.csv", dtype={"text": str})
