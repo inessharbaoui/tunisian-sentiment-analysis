@@ -1,0 +1,8 @@
+{
+  "best_C": 3,
+  "val_macro_f1": 0.9606118266978922,
+  "tsac_test_macro_f1": 0.9524781730444167,
+  "tsac_test_n": 3160,
+  "tunizi_macro_f1": 0.7277053304048946,
+  "tunizi_n": 2929
+}
