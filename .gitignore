@@ -9,3 +9,4 @@ models/
 *.bin
 *.safetensors
 results/error_sample_*.csv
+results/error_sample_*.csv
