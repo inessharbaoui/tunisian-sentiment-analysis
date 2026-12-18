@@ -23,7 +23,7 @@ THEME = {
 
 REASONS = {
     "low_confidence": "The model is not confident enough for a firm answer. "
-                      "Very short comments and unusual spellings are the hardest cases.",
+                      "Treat this result with caution.",
     "models_disagree": "The two models give different answers, so treat this result with caution.",
 }
 
@@ -170,6 +170,6 @@ if analyze:
 
 st.markdown(
     '<p class="foot">Model: XLM-RoBERTa fine-tuned on Tunisian comments, checked against a TF-IDF model. '
-    "Results can be wrong, especially for very short comments.</p>",
+    "Results can be wrong.</p>",
     unsafe_allow_html=True,
 )
