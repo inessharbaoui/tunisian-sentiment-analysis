@@ -67,6 +67,6 @@ For XLM-R, run src/train_transformer.py on a GPU with the four CSV files from da
 - Only positive and negative classes. No neutral class and no French.
 - 49 TUNIZI texts also appear in TSAC (26 in train, 23 in test).
 - The TUNIZI license is unclear.
-
+- Experiment (src/augment_data.py): training with spelling-variant augmentation (3 epochs, single run) gave TSAC test 0.9149 and TUNIZI 0.7096, against 0.9199 and 0.7047 without augmentation. No clear gain. Robustness to spelling variants was not measured. The augmented model weights are not stored in this repository.
 
 
